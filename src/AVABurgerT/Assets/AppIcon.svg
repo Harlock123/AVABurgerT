@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVABurgerT's icon: a tall burger (bun, lettuce, cheese, patty, tomato, bun) dropping onto a plate, beside a
+       ladder and a girder floor, on a night-blue tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <radialGradient id="panel" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#26346e"/>
+      <stop offset="1" stop-color="#0b1030"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <g clip-path="url(#tile)">
+    <!-- a ladder and the floor girders -->
+    <path d="M196 0 V256 M228 0 V256 M196 40 H228 M196 72 H228 M196 104 H228 M196 136 H228 M196 168 H228" stroke="#6fd3ff" stroke-width="6"/>
+    <rect x="0" y="52" width="256" height="10" fill="#3c64ff"/>
+  </g>
+  <!-- the plate -->
+  <ellipse cx="108" cy="222" rx="82" ry="14" fill="#e8ecf4" stroke="#8a93a8" stroke-width="4"/>
+  <!-- the burger, bottom up -->
+  <path d="M50 190 H166 Q166 206 150 206 H66 Q50 206 50 190 Z" fill="#e0a050" stroke="#7a4a14" stroke-width="4"/>
+  <rect x="46" y="172" width="124" height="16" rx="8" fill="#e8402e" stroke="#7a1a10" stroke-width="4"/>
+  <rect x="44" y="148" width="128" height="24" rx="12" fill="#7a3e1c" stroke="#3a1a08" stroke-width="4"/>
+  <path d="M42 140 H174 L162 156 L150 142 L138 156 L126 142 L114 156 L102 142 L90 156 L78 142 L66 156 L54 142 Z" fill="#ffd23a" stroke="#8a6a00" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M38 132 q10 -10 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 V142 H38 Z" fill="#5cd14a" stroke="#2a6a1e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M44 124 Q46 72 108 72 Q170 72 172 124 Z" fill="#e8a24a" stroke="#7a4a14" stroke-width="4"/>
+  <g fill="#fff4d0">
+    <ellipse cx="84" cy="96" rx="5" ry="3" transform="rotate(-20 84 96)"/>
+    <ellipse cx="108" cy="88" rx="5" ry="3"/>
+    <ellipse cx="132" cy="96" rx="5" ry="3" transform="rotate(20 132 96)"/>
+    <ellipse cx="96" cy="110" rx="5" ry="3"/>
+    <ellipse cx="122" cy="110" rx="5" ry="3"/>
+  </g>
+  <!-- falling marks -->
+  <path d="M30 80 V104 M186 80 V104" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#5a78d8" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
